@@ -1,0 +1,9 @@
+Evaluasi Model Penyakit Paru-paru
+
+Akurasi,0.6225
+Presisi,0.6322
+Recall,0.6225
+F1-Score,0.6180
+Total Sampel,1200
+Prediksi Benar,747
+Prediksi Salah,453
