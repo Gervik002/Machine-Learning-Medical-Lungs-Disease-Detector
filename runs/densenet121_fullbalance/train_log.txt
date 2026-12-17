@@ -1,0 +1,21 @@
+split        test  train   val
+label                         
+LUNG_LESION  3000   6871  1211
+NORMAL       9861  42747  7753
+PNEUMONIA     503    676   127
+{"epoch": 1, "train_loss": 1.0095, "val_loss": 0.7123, "val_macro_auc": 0.7172, "val_bal_acc": 0.5311, "val_macro_f1": 0.4319, "val_auc_NORMAL": 0.7184, "val_auc_PNEUMONIA": 0.7526, "val_auc_LUNG_LESION": 0.6807, "sec": 126.9521}
+{"epoch": 2, "train_loss": 0.8372, "val_loss": 0.8677, "val_macro_auc": 0.7197, "val_bal_acc": 0.5482, "val_macro_f1": 0.3952, "val_auc_NORMAL": 0.7328, "val_auc_PNEUMONIA": 0.7349, "val_auc_LUNG_LESION": 0.6914, "sec": 39.5166}
+{"epoch": 3, "train_loss": 0.6876, "val_loss": 0.7413, "val_macro_auc": 0.7161, "val_bal_acc": 0.5376, "val_macro_f1": 0.4345, "val_auc_NORMAL": 0.7262, "val_auc_PNEUMONIA": 0.7395, "val_auc_LUNG_LESION": 0.6826, "sec": 39.5535}
+{"epoch": 4, "train_loss": 0.6026, "val_loss": 0.8479, "val_macro_auc": 0.6836, "val_bal_acc": 0.5048, "val_macro_f1": 0.4104, "val_auc_NORMAL": 0.7115, "val_auc_PNEUMONIA": 0.6177, "val_auc_LUNG_LESION": 0.7217, "sec": 39.5027}
+{"epoch": 5, "train_loss": 0.5665, "val_loss": 0.537, "val_macro_auc": 0.7334, "val_bal_acc": 0.4916, "val_macro_f1": 0.458, "val_auc_NORMAL": 0.745, "val_auc_PNEUMONIA": 0.7178, "val_auc_LUNG_LESION": 0.7374, "sec": 39.3988}
+{"epoch": 6, "train_loss": 0.5272, "val_loss": 0.6056, "val_macro_auc": 0.7138, "val_bal_acc": 0.4811, "val_macro_f1": 0.4414, "val_auc_NORMAL": 0.7592, "val_auc_PNEUMONIA": 0.6343, "val_auc_LUNG_LESION": 0.7479, "sec": 39.4822}
+{"epoch": 7, "train_loss": 0.5022, "val_loss": 0.6338, "val_macro_auc": 0.7378, "val_bal_acc": 0.5029, "val_macro_f1": 0.4439, "val_auc_NORMAL": 0.76, "val_auc_PNEUMONIA": 0.7049, "val_auc_LUNG_LESION": 0.7486, "sec": 39.292}
+{"epoch": 8, "train_loss": 0.4949, "val_loss": 0.7386, "val_macro_auc": 0.7189, "val_bal_acc": 0.4832, "val_macro_f1": 0.3935, "val_auc_NORMAL": 0.7664, "val_auc_PNEUMONIA": 0.6363, "val_auc_LUNG_LESION": 0.7539, "sec": 39.2736}
+{"epoch": 9, "train_loss": 0.4687, "val_loss": 0.5073, "val_macro_auc": 0.7294, "val_bal_acc": 0.4826, "val_macro_f1": 0.4683, "val_auc_NORMAL": 0.7664, "val_auc_PNEUMONIA": 0.6699, "val_auc_LUNG_LESION": 0.7518, "sec": 39.3404}
+{"epoch": 10, "train_loss": 0.4686, "val_loss": 0.5736, "val_macro_auc": 0.7223, "val_bal_acc": 0.4945, "val_macro_f1": 0.4532, "val_auc_NORMAL": 0.7708, "val_auc_PNEUMONIA": 0.6385, "val_auc_LUNG_LESION": 0.7576, "sec": 39.1848}
+{"epoch": 11, "train_loss": 0.4452, "val_loss": 0.5709, "val_macro_auc": 0.7324, "val_bal_acc": 0.4844, "val_macro_f1": 0.4463, "val_auc_NORMAL": 0.7683, "val_auc_PNEUMONIA": 0.665, "val_auc_LUNG_LESION": 0.7637, "sec": 39.2466}
+{"epoch": 12, "train_loss": 0.4323, "val_loss": 0.5062, "val_macro_auc": 0.7122, "val_bal_acc": 0.4828, "val_macro_f1": 0.4691, "val_auc_NORMAL": 0.7621, "val_auc_PNEUMONIA": 0.6133, "val_auc_LUNG_LESION": 0.7612, "sec": 39.3969}
+{"epoch": 13, "train_loss": 0.4182, "val_loss": 0.5009, "val_macro_auc": 0.7139, "val_bal_acc": 0.4847, "val_macro_f1": 0.472, "val_auc_NORMAL": 0.7647, "val_auc_PNEUMONIA": 0.6167, "val_auc_LUNG_LESION": 0.7603, "sec": 39.2246}
+early stopping at epoch 13
+temperature=0.949  screening threshold (abnormal prob) @ sens 0.9: 0.264
+best val macro-AUC 0.7378; saved runs\densenet121\model.pth

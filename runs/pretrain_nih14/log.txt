@@ -1,0 +1,7 @@
+{"epoch": 1, "val_mean_auc": 0.8019, "Mass": 0.812, "Nodule": 0.695, "Pneumonia": 0.732, "sec": 289}
+{"epoch": 2, "val_mean_auc": 0.8068, "Mass": 0.824, "Nodule": 0.737, "Pneumonia": 0.744, "sec": 200}
+{"epoch": 3, "val_mean_auc": 0.8208, "Mass": 0.853, "Nodule": 0.744, "Pneumonia": 0.765, "sec": 200}
+{"epoch": 4, "val_mean_auc": 0.8241, "Mass": 0.854, "Nodule": 0.746, "Pneumonia": 0.766, "sec": 201}
+{"epoch": 5, "val_mean_auc": 0.8268, "Mass": 0.861, "Nodule": 0.756, "Pneumonia": 0.772, "sec": 200}
+{"epoch": 6, "val_mean_auc": 0.8254, "Mass": 0.859, "Nodule": 0.757, "Pneumonia": 0.772, "sec": 200}
+best val mean AUC 0.8267556962151742
