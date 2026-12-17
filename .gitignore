@@ -1,0 +1,35 @@
+# Datasets and generated manifests (download/prepare with scripts/prepare_nih.py)
+data/
+
+# Model weights and checkpoints (too large for git; regenerate or request them)
+*.pth
+*.pt
+*.ckpt
+runs/*/checkpoints/
+runs/*/best_state.pt
+
+# Runtime uploads and Python caches
+static/uploads/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Local logs (training logs inside runs/ are kept on purpose)
+logs/
+*.log
